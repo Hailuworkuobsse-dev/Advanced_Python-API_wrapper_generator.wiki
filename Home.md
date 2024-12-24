@@ -1,6 +1,8 @@
 Welcome to the Advanced_Python-API_wrapper_generator wiki!
 # API Wrapper Generator
 
+By Hailu Worku Obsse 
+
 This project is a Python tool that automatically generates API wrapper libraries from OpenAPI (Swagger) specifications. It leverages metaprogramming techniques to dynamically create Python classes and methods that simplify interacting with RESTful APIs.
 
 ## Features
